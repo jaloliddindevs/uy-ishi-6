@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!DOCTYPE html>
+    <html lang="ru">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Форма заявки</title>
+        <style>
+          body {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            background: linear-gradient(to right, #ff6aab, #8b6eff);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(8px);
+          }
+
+          .form-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            width: 90%;
+            max-width: 500px;
+            text-align: center;
+          }
+
+          h2 {
+            margin-bottom: 20px;
+            color: #333;
+          }
+
+          input,
+          textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            box-sizing: border-box;
+          }
+
+          button {
+            background: linear-gradient(to right, #c145dd, #6e54e7);
+            color: white;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+          }
+
+          button:hover {
+            background: linear-gradient(to right, #b23fcf, #5d45d0);
+          }
+        </style>
+      </head>
+      <body>
+        <div class="form-container">
+          <h2>ФОРМА ЗАЯВКИ</h2>
+          <form>
+            <input type="text" placeholder="Ваше имя" required />
+            <input type="email" placeholder="Ваш e-mail" required />
+            <textarea
+              rows="4"
+              placeholder="Ваше сообщение (марка автомобиля, цвет, номер и т.п.)"
+              required
+            ></textarea>
+            <button type="submit">отправить</button>
+          </form>
+        </div>
+      </body>
+    </html>
+  </body>
+</html>
